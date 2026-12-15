@@ -1,0 +1,27 @@
+{
+  "name": "inferencelab-flight-recorder",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.12.0" },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --disable-warning=ExperimentalWarning --test tests/*.test.ts",
+    "build": "vite build",
+    "smoke": "node tests/browser-smoke.mjs"
+  },
+  "dependencies": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "react-is": "19.2.0",
+    "recharts": "3.3.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.3",
+    "@types/react-dom": "19.2.3",
+    "playwright-core": "1.62.0",
+    "typescript": "5.9.3",
+    "vite": "7.3.1"
+  }
+}

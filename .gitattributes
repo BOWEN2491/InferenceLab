@@ -1,0 +1,2 @@
+# Shell scripts run on Linux Pods and are hashed for sealed launches; keep LF on every checkout.
+*.sh text eol=lf

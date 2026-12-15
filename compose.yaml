@@ -1,0 +1,16 @@
+name: inferencelab-flight-recorder
+services:
+  lab:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    init: true
+    ports:
+      - "127.0.0.1:${FLIGHT_RECORDER_PORT:-8765}:8765"
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m
+    stop_grace_period: 12s
+    cpus: 2.0
+    mem_limit: 512m
+    pids_limit: 40

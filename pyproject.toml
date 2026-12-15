@@ -1,0 +1,23 @@
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inferencelab"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["httpx>=0.28,<0.30"]
+
+[project.optional-dependencies]
+report = ["matplotlib>=3.10,<3.12"]
+test = ["pytest>=8,<10"]
+serving = ["starlette>=0.52,<2", "uvicorn>=0.40,<1"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

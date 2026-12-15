@@ -1,0 +1,12 @@
+# Explicit CPU-serving pins from the verified CPython 3.12 environment.
+# The Linux image resolves these pins in CI; local Docker verification is separate.
+anyio==4.16.0
+certifi==2026.11.20
+click==8.5.1
+h11==0.16.0
+httpcore==1.0.9
+httpx==0.29.0
+idna==3.22
+starlette==1.10.0
+typing-extensions==4.16.0
+uvicorn==0.56.0

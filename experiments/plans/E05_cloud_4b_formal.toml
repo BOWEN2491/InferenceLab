@@ -1,0 +1,36 @@
+experiment_id = "E05"
+engine = "vllm"
+model = "Qwen/Qwen3-4B"
+hf_id = "Qwen/Qwen3-4B"
+model_revision = "1cfa9a7208912126459214e8b04321603b3df60c"
+image_digest = "sha256:0a360022e8de4375af99430f84e8b38951acc397252163a37ceac7204d01be35"
+temperature = 0
+seed = 42
+concurrency = 1
+stream = true
+thinking = false
+force_output_tokens = true
+continuous_usage_stats = true
+token_tolerance = 0
+prefix_tokens = [512, 1024]
+suffix_tokens = 64
+output_tokens = 32
+cache_conditions = ["cold", "warm"]
+block_size = 16
+warmups = 0
+measured = 10
+research_question = "Verified reuse with prefix caching enabled"
+independent_variables = ["prefix cache"]
+dependent_variables = ["TTFC", "E2E", "actual token usage", "throughput"]
+control_variables = ["model and tokenizer revision", "R1 precision and KV cache budget"]
+limitations = ["Conditional on pinned-tokenizer acceptance. Ten distinct pairs per prefix per arm. The cold request primes the warm request."]
+
+[cloud]
+sampling_policy = "formal"
+client_concurrencies = [1]
+
+[timeouts]
+connect_s = 3
+first_byte_s = 25
+stall_s = 12
+total_s = 40

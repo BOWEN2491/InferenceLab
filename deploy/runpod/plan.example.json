@@ -1,0 +1,42 @@
+{
+  "run_id": "<unique-run-id>",
+  "checkpoint": "<40 lowercase hex digits>",
+  "approval_expires_utc": "<UTC timestamp>",
+  "engines": "vllm,sglang",
+  "phases": "control,pilot",
+  "payload_fixed": {
+    "name": "<unique-run-id>",
+    "cloud": "SECURE",
+    "templateId": "runpod-torch-v280",
+    "image": "runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404",
+    "gpu": {
+      "id": "NVIDIA A40",
+      "count": 1,
+      "minCudaVersion": "12.9"
+    },
+    "disk": 80,
+    "mounts": {},
+    "ports": [],
+    "startJupyter": false,
+    "startSsh": false,
+    "restarts": {
+      "policy": "NEVER",
+      "terminateOnExit": true
+    }
+  },
+  "controls": {
+    "max_combined_usd_h": 0.75
+  },
+  "transfer": {
+    "evidence_archive_max_bytes": 8388608
+  },
+  "source": {
+    "configs": [
+      "experiments/plans/E04_vllm_same_pod.toml",
+      "experiments/plans/E01_sglang_pilot.toml",
+      "experiments/plans/E02_sglang_pilot.toml",
+      "experiments/plans/E03_sglang_pilot.toml",
+      "experiments/plans/E04_sglang_pilot.toml"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "c7_frozen_sha256": "5f267bbfc4a381645c21cf3f7fed56099cde96da39062423bd49a94758d54470",
+  "description": "LF-normalized portability guard. The formal C7 archive separately uses exact file bytes.",
+  "normalized_lf_sha256": {
+    "deploy/runpod/controller.py": "ae875a8fc2d74e8c962f9048b956553177610d46a94ed5380eae1e652bfb39c2",
+    "deploy/runpod/launch.ps1": "11a3f5743ef6bcace43a802b63e8bcf5b796681bd7acb7a774516bfa30d650f3",
+    "deploy/runpod/plan.example.json": "08d44362d4b6976bb42506d9e21cd54fe70ceb4483080344df9be7f1f187e5e6",
+    "deploy/runpod/pod.sh": "d36087403d3b4e33c26b10f984958e1674fddf9c3a7c0d8f0e93c8742988b910",
+    "deploy/runpod/sglang-cu129.txt": "1de9fd7376bba11d28de664cc3f933e92615f119304f2aad0a157249114b1953",
+    "requirements.lock": "70603ae6d66b793663fca5dd911d781477e18bbccdca779b922e351fb5b020c7",
+    "src/inferencelab/__init__.py": "afc785c0db87b9f0be8fb8749998c5599c6ca5081ae2787543f641aa042c938d",
+    "src/inferencelab/engines.py": "2b308fe15e656251baf976938c43a32d4b21ae9e1316e355c93e9ad00b73a8da",
+    "src/inferencelab/schema.py": "4bf3f11d4486cc69f68f6a33fa19434c2c15b6aae66cc64ed712d589ebb32d53",
+    "src/inferencelab/serving.py": "3e9fb27743e4fb11340a74761b6ba42ae4ac62a3353c21a391ffa9f6e93dbdf6",
+    "src/inferencelab/serving_bench.py": "fccffda8d4ec1d7ca12c9cbb09163a4d208cfb094d1405cb39a31d70835c6ffb",
+    "src/inferencelab/serving_c4.py": "534ba8f11c5f258a7ddb55609ee1e10069e590960a66bb46a32fa27fd704470f",
+    "src/inferencelab/serving_c5.py": "dc7ab5a23a4b5328d697fe8f791b67ec42c48877a93505be39b671b2d8717822",
+    "src/inferencelab/serving_c5_run.py": "cf712f9786593016d5e1ace1eaa8ca52ee4fddb1c67b068af5f003fa078f45f3",
+    "src/inferencelab/serving_c6.py": "22b87bd4c86b4f98ded29b5ec47b6b70c57f0306ae62fc801ab057abda42a9a0",
+    "src/inferencelab/serving_core.py": "bbfd93037bb76844dce9a8a8073b9c1768c0d87ddb0103f4f446e1d5c4fb0d0b",
+    "src/inferencelab/serving_cpu_demo.py": "9178760e8d792cb8f8f6182783b8a8e6df08abb70934173a300090ae84e1d328",
+    "src/inferencelab/serving_metrics.py": "92955077258a682579dcdef23c8f875d748f7507dbd2627f142185541a1a285f",
+    "src/inferencelab/serving_mock.py": "4d9157c22dde45ce073048855ab828a30df42fde83aec8ed5deacfbf5a9fc886",
+    "src/inferencelab/serving_pool.py": "81bec5b64c15d71c33a87c7daa98c724b9cf36ac271303de3267ed137f8af388",
+    "src/inferencelab/serving_study_guard.py": "1076ec364dcb45f2358f48bb3643e6ed8585c8ab0f4f8b307b6ca1dfa979e6ad",
+    "src/inferencelab/serving_telemetry.py": "7b0463de321f382a37894cb3b9120d199c0c1b02fa9cf05ca93e5ce381b7e868",
+    "src/inferencelab/serving_telemetry_analysis.py": "d91ef0f5ee4577981e7e97f26534296fa8cfb3db3b22ae545c817c08c9dd2ec1",
+    "src/inferencelab/serving_telemetry_study.py": "c9a13cf74b0acc976c68682e0b79cfb1d24f75342364bc8ff1473a0e8ec2da2b",
+    "src/inferencelab/serving_vllm.py": "5d51bf45e07328a55dc4c0abe09c608da9ffe9ca3729046df3d2c60eec6ac7ed"
+  },
+  "schema": 1
+}
